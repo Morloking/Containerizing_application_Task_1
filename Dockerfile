@@ -3,7 +3,7 @@ RUN apt-get update && apt-get install -y build-essential nano && rm -rf /var/lib
 
 WORKDIR /usr/src/Docker_homework_1
 
-COPY . .
+COPY main.cpp .
 
 RUN g++ main.cpp -o main
 
