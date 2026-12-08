@@ -15,4 +15,4 @@ docker run homework_1
 ```
 
 
-![Result](.result.png)
+![Result](./result.png)
